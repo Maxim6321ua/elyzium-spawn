@@ -1,0 +1,43 @@
+# Спавн-зона: захист від мобів і PvP, локальний дощ
+
+# Локальний дощ: гравці в зоні та в радіусі навколо неї бачать дощ, інші — справжню погоду.
+# Якщо у світі справжній дощ, його бачать усі.
+local_rain = true
+rain_radius = 48
+
+# Захист по всій висоті (true) чи лише в межах Y, які вибрали вандом (false)
+ignore_height = true
+
+# Як часто прибирати мобів у зоні (секунди)
+mob_sweep_seconds = 2
+
+# Кого не прибираємо і не блокуємо в зоні (NPC, жителі, свійські тварини)
+keep_mobs = [
+  "minecraft:npc",
+  "minecraft:villager",
+  "minecraft:villager_v2",
+  "minecraft:wandering_trader",
+  "minecraft:cow",
+  "minecraft:pig",
+  "minecraft:sheep",
+  "minecraft:chicken",
+  "minecraft:rabbit",
+  "minecraft:horse",
+  "minecraft:donkey",
+  "minecraft:mule",
+  "minecraft:wolf",
+  "minecraft:cat",
+  "minecraft:ocelot",
+  "minecraft:parrot",
+  "minecraft:fox",
+  "minecraft:bee",
+  "minecraft:turtle",
+  "minecraft:axolotl",
+  "minecraft:frog",
+  "minecraft:goat",
+  "minecraft:camel",
+  "minecraft:panda",
+  "minecraft:llama",
+  "minecraft:iron_golem",
+  "minecraft:snow_golem",
+]
