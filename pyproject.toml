@@ -7,6 +7,9 @@ name = "endstone-spawn"
 version = "1.0.0"
 description = "Спавн-зона: ванд для виділення, захист від мобів і PvP, локальний дощ"
 requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Maxim6321ua (Timoxa Craft Studio)" }]
 dependencies = ["endstone>=0.11.0"]
 
 [project.entry-points.endstone]
